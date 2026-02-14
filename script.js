@@ -4,7 +4,7 @@ const btnDecirSi = document.querySelector("#btnYes");
 let fontSize = 2.0;
 
 let mensajes = [
-    "¿Realmente estás segura?",
+  "¿Realmente estás segura?",
   "Piénsalo bien",
   "Te dije que lo pensaras más detenidamente",
   "Cambiar de decisión está bien",
@@ -18,7 +18,7 @@ let mensajes = [
   "Confía en tu corazón 💖",
   "Última oportunidad para elegir bien",
   "Yo sé que quieres decir que sí 😌",
-  "El universo quiere que presiones 'sí'"
+  "El universo quiere que presiones 'sí'",
 ];
 
 btnDecirNo.addEventListener("click", () => {
@@ -78,4 +78,5 @@ btnCerrarCarta.addEventListener("click", () => {
     paperElement.classList.remove("close-paper");
   }, 500);
 });
+
 
