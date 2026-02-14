@@ -9,15 +9,15 @@ let mensajes = [
   "Te dije que lo pensaras más detenidamente",
   "Cambiar de decisión está bien",
   "Mira el otro botón, di que sí :D",
-  "No seas así 😢",
+  "No seas así",
   "Prometo que el 'sí' es mejor opción",
   "¿Y si lo reconsideras?",
   "El botón de 'sí' se siente solito",
-  "Creo que te equivocaste de botón 🤔",
+  "Creo que te equivocaste de botón",
   "Dale una oportunidad al 'sí'",
-  "Confía en tu corazón 💖",
+  "Confía en tu corazón",
   "Última oportunidad para elegir bien",
-  "Yo sé que quieres decir que sí 😌",
+  "Yo sé que quieres decir que sí",
   "El universo quiere que presiones 'sí'",
 ];
 
@@ -78,5 +78,6 @@ btnCerrarCarta.addEventListener("click", () => {
     paperElement.classList.remove("close-paper");
   }, 500);
 });
+
 
 
