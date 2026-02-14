@@ -1,0 +1,211 @@
+/* RESET CSS */
+
+* {
+  min-width: 0;
+  font: inherit;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img,
+video,
+svg {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: #f6e1e2;
+}
+
+/* MAIN EN VERTICAL */
+
+main {
+  height: 100vh;
+  display: flex;
+  flex-direction: column; /* Vertical */
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* TITULOS */
+
+main h1 {
+  font-size: 2rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* CONTENEDOR DE BOTONES */
+
+.option {
+  display: flex;
+  gap: 15px;
+  align-items: center; /* evita estiramiento vertical */
+}
+
+/* BOTONES */
+.option button {
+  padding: 0.5rem 1.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+  cursor: pointer;
+  box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.2);
+
+  flex: 0 0 auto;
+
+  transition: all 0.2s ease;
+}
+
+#btnYes {
+  background-color: limegreen;
+}
+
+#btnNo {
+  background-color: tomato;
+}
+
+/* MENSAJE FINAL */
+
+#message {
+  position: fixed;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  top: 0;
+  display: none;
+  background-color: #f6e1e2;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#message h1 {
+  font-size: 3rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.contenedorLetter {
+  display: none;
+  background-color: #f6e1e2;
+  flex-direction: column;
+  gap: 3rem;
+  justify-content: center;
+  align-items: center;
+
+  position: fixed;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  top: 0;
+  gap: 20px;
+}
+
+.container-letter {
+  position: relative;
+}
+
+.cover {
+  position: absolute;
+  border-left: 240px solid transparent;
+  border-right: 240px solid transparent;
+  border-top: 120px solid #fe3334;
+  border-bottom: 120px solid transparent;
+
+  transition: transform 0.75s;
+  transform-origin: top;
+}
+
+.paper {
+  padding: 1.5rem;
+  line-height: 1.5rem;
+  position: absolute;
+  z-index: -1;
+  background-color: white;
+  width: 450px;
+  height: 240px;
+  margin-left: 15px;
+}
+
+.letter {
+  border-left: 240px solid #ff989e;
+  border-right: 240px solid #ff989e;
+  border-top: 120px solid transparent;
+  border-bottom: 120px solid #ff858a;
+}
+
+.options2 {
+  display: flex;
+  gap: 3rem;
+
+  button {
+    color: #ff3234;
+    font-weight: 600;
+    border-radius: 3px;
+    background-color: #fad7df;
+    padding: 0.5rem 1rem;
+    border: 1px solid #fe3334;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background-color: #ff989e;
+    color: white;
+  }
+}
+
+.btnLetterStyle {
+  color: #ff3234;
+  font-weight: 600;
+  border-radius: 3px;
+  background-color: #fad7df;
+  padding: 0.5rem 1rem;
+  border: 1px solid #fe3334;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btnLetterStyle:hover {
+  background-color: #ff989e;
+  color: white;
+}
+
+.open-cover {
+  transform: rotateX(180deg);
+}
+
+.open-paper {
+  animation: openPaper 0.5s forwards;
+}
+
+.close-paper {
+  animation: closePaper 0.5s forwards;
+}
+
+@keyframes openPaper {
+  0% {
+    top: 0;
+  }
+  100% {
+    top: -180px;
+  }
+}
+
+@keyframes closePaper {
+  0% {
+    top: -180px;
+  }
+  100% {
+    top: 0;
+  }
+}
